@@ -14,6 +14,7 @@ I am a Ph.D. student at [Nanjing University](https://www.nju.edu.cn/en/) and a m
 
 # News
 
+- *2026.12*: &nbsp;🎉🎉 Our paper on TraceLens, a concept-driven system for LLM output attribution and data debugging, was accepted to CHI 2027.
 - *2026.02*: &nbsp;🎉🎉 Our work on adaptive token pacing for LLM streaming was accepted to CHI EA 2026.
 - *2025.12*: &nbsp;🎉🎉 Our work on LLM-driven multi-agent simulation for supply-chain partner selection was accepted to IUI 2026.
 - *2024.02*: &nbsp;🎉🎉 Our paper on inertia-aware monocular capture of 3D human-object interactions was accepted to CVPR 2024.
