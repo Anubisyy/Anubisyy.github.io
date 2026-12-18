@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am an incoming Ph.D. student at [Nanjing University](https://www.nju.edu.cn/en/), advised by Prof. [Ke Xu](https://lukexuke.github.io/). I will start in August 2026. My research interests include text data augmentation and evaluation, LLM agents, data visualization, and human-computer interaction.
+I am a Ph.D. student at [Nanjing University](https://www.nju.edu.cn/en/), advised by Prof. [Ke Xu](https://lukexuke.github.io/). My research interests include text data augmentation and evaluation, LLM agents, data visualization, and human-computer interaction.
 
 # News
 
@@ -70,7 +70,7 @@ IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2024.
 
 # Education
 
-- *2026.08 - Expected*: Ph.D. student, Nanjing University. Advisor: Prof. [Ke Xu](https://lukexuke.github.io/).
+- *2026.08 - Present*: Ph.D. student, Nanjing University. Advisor: Prof. [Ke Xu](https://lukexuke.github.io/).
 - *2024.08 - 2025.01*: GLOBE COE Exchange Program in Computer Science, University of California, Berkeley.
 - *2022.09 - 2026.06*: B.Eng. in Computer Science and Technology, School of Information Science and Technology (SIST), ShanghaiTech University.
 
