@@ -20,6 +20,18 @@ I am a Ph.D. student at [Nanjing University](https://www.nju.edu.cn/en/), advise
 
 # Publications
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2027</div><img src='images/TraceLens.png' alt="TraceLens teaser" width="100%" style="aspect-ratio: 16 / 9; object-fit: contain; background: #fff;"></div></div>
+<div class='paper-box-text' markdown="1">
+
+TraceLens: A Concept-Driven System for Efficient LLM Output Attribution and Data Debugging
+
+**Junye Wang**, Zhuochen Jin, Yutong Wu, HaoBo Ma, Xianglei Lyu, Zhao Wang, Yun Li, Fang Zhao, Ke Xu
+
+ACM CHI Conference on Human Factors in Computing Systems (CHI), 2027.
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI EA 2026</div><img src='images/just-in-time-tokens.png' alt="Just-in-Time Tokens teaser" width="100%" style="aspect-ratio: 16 / 9; object-fit: cover;"></div></div>
 <div class='paper-box-text' markdown="1">
 
