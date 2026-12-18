@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Ph.D. student at [Nanjing University](https://www.nju.edu.cn/en/) and a member of [PRLab@NJU](https://prlab-nju.com/nju/). I am advised by Prof. [Ke Xu](https://lukexuke.github.io/). My research interests include text data augmentation and evaluation, LLM agents, data visualization, and human-computer interaction.
+I am a Ph.D. student at [Nanjing University](https://www.nju.edu.cn/en/) and a member of [PRLab@NJU](https://prlab-nju.com/nju/). I am advised by Prof. [Ke Xu](https://lukexuke.github.io/). My research interests include text data augmentation and evaluation, LLM agents, and human-computer interaction.
 
 # News
 
