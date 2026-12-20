@@ -71,7 +71,7 @@ IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2024.
 
 # Honors and Awards
 
-- *2026.08*: 🥈 Second Prize, Alibaba Cloud Tianchi Advanced Fintech AI Competition (AFAC 2026).
+- *2026.08*: 🥈 Second Prize, Alibaba Cloud Tianchi Advanced Fintech AI Competition ([AFAC 2026](https://afac.alipay.com/)).
 - *2026*: ShanghaiTech University Outstanding Graduate.
 - *2025.12*: 4th Place Nationally, Track Three: Data Intelligence Decision Science, TGAC Tencent Game Algorithm Competition.
 - *2025.09*: Third Prize, AMD Enterprise Track, the 20th China Graduate Electronics Design Contest; Third Prize, Shanghai Division.
